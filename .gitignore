@@ -1,0 +1,23 @@
+# Java  Maven
+target
+.class
+
+# Node  frontend
+node_modules
+dist
+
+# Environment files and secrets
+.env
+.env.
+!.env.example
+
+# IDE files
+.vscode
+.idea
+
+# Logs
+.log
+
+# OS files
+.DS_Store
+Thumbs.db
